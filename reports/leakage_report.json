@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "prediction_cutoff": 2022,
+  "total_features_audited": 24,
+  "flagged_features": [],
+  "suspicious_correlations": [],
+  "temporal_violations": []
+}

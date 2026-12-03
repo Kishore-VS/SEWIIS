@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>ML Evaluation Graphs & Confusion Matrices</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 40px; background: #0f172a; color: #f8fafc; }
+        h1 { color: #38bdf8; margin-bottom: 8px; }
+        p { color: #94a3b8; font-size: 14px; margin-bottom: 24px; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px; }
+        .full { grid-column: span 2; }
+        .card { background: #1e293b; padding: 20px; border-radius: 12px; border: 1px solid #334155; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3); }
+        .card h2 { font-size: 16px; color: #e2e8f0; margin-top: 0; margin-bottom: 12px; }
+        img { width: 100%; border-radius: 8px; background: white; }
+    </style>
+</head>
+<body>
+    <h1>Empirical Machine Learning Evaluation Suite</h1>
+    <p>Authentic out-of-time evaluation graphs, confusion matrices, reliability curves, and fairness diagnostics generated on test cohort (N = 1,500).</p>
+
+    <div class="grid">
+        <div class="card full">
+            <h2>1. Out-of-Time Confusion Matrices Across All 4 Benchmark Architectures</h2>
+            <img src="figures/confusion_matrices_all_models.png" alt="Confusion Matrices"/>
+        </div>
+
+        <div class="card">
+            <h2>2. Receiver Operating Characteristic (ROC) Benchmark</h2>
+            <img src="figures/roc_curves_comparison.png" alt="ROC Curves"/>
+        </div>
+
+        <div class="card">
+            <h2>3. Precision-Recall Curves (Class Imbalance Benchmark)</h2>
+            <img src="figures/precision_recall_curves.png" alt="Precision Recall Curves"/>
+        </div>
+
+        <div class="card">
+            <h2>4. Isotonic Probability Calibration Reliability Curves</h2>
+            <img src="figures/calibration_reliability_curves.png" alt="Calibration Curve"/>
+        </div>
+
+        <div class="card">
+            <h2>5. DSSG Intervention Capacity & Reach Curves (Policy Targeting)</h2>
+            <img src="figures/intervention_capacity_curve.png" alt="Capacity Curve"/>
+        </div>
+
+        <div class="card">
+            <h2>6. Top 15 Most Predictive Feature Importance Rankings</h2>
+            <img src="figures/feature_importance_ranking.png" alt="Feature Importance"/>
+        </div>
+
+        <div class="card">
+            <h2>7. Aequitas Subgroup Fairness & Demographic Parity Audit</h2>
+            <img src="figures/subgroup_fairness_disparity.png" alt="Fairness Parity"/>
+        </div>
+    </div>
+</body>
+</html>

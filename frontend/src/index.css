@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #ebf0f7;
+    color: #1e293b;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* --- Light Neomorphic Soft UI Utilities --- */
+.neo-box {
+  background: #ebf0f7;
+  box-shadow: 6px 6px 14px #cad5e5, -6px -6px 14px #ffffff;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+}
+
+.neo-box-subtle {
+  background: #edf2f8;
+  box-shadow: 4px 4px 9px #cbd7e7, -4px -4px 9px #ffffff;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.neo-inset {
+  background: #e2e9f3;
+  box-shadow: inset 3px 3px 6px #cad5e5, inset -3px -3px 6px #ffffff;
+  border-radius: 12px;
+  border: 1px solid rgba(200, 210, 225, 0.4);
+}
+
+.neo-btn {
+  background: #ebf0f7;
+  box-shadow: 4px 4px 8px #cad5e5, -4px -4px 8px #ffffff;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.neo-btn:hover {
+  box-shadow: 2px 2px 5px #cad5e5, -2px -2px 5px #ffffff;
+  transform: translateY(1px);
+}
+
+.neo-btn:active, .neo-btn-pressed {
+  background: #e2e9f3;
+  box-shadow: inset 3px 3px 6px #cad5e5, inset -3px -3px 6px #ffffff;
+}
+
+.neo-pill {
+  background: #ebf0f7;
+  box-shadow: 3px 3px 6px #cad5e5, -3px -3px 6px #ffffff;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+/* Light Smooth Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #ebf0f7;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+  box-shadow: inset 1px 1px 2px #94a3b8;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Light Neomorphic Range Slider */
+input[type="range"] {
+  -webkit-appearance: none;
+  background: #e2e9f3;
+  box-shadow: inset 2px 2px 5px #cad5e5, inset -2px -2px 5px #ffffff;
+  border-radius: 9999px;
+  height: 9px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: #059669;
+  box-shadow: 2px 2px 5px #94a3b8, -2px -2px 5px #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+  box-shadow: 0 0 12px rgba(5, 150, 105, 0.6);
+}

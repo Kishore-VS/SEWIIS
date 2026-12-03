@@ -1,0 +1,136 @@
+{
+  "prediction_drift": {},
+  "feature_drift": {
+    "gpa_current": {
+      "ks_stat": 0.036,
+      "p_value": 0.28549,
+      "drift_detected": false
+    },
+    "gpa_mean_2y": {
+      "ks_stat": 0.0293,
+      "p_value": 0.53889,
+      "drift_detected": false
+    },
+    "gpa_mean_3y": {
+      "ks_stat": 0.0233,
+      "p_value": 0.809,
+      "drift_detected": false
+    },
+    "gpa_slope": {
+      "ks_stat": 0.0827,
+      "p_value": 7e-05,
+      "drift_detected": true
+    },
+    "gpa_volatility": {
+      "ks_stat": 0.0707,
+      "p_value": 0.00111,
+      "drift_detected": true
+    },
+    "gpa_consecutive_drops": {
+      "ks_stat": 0.004,
+      "p_value": 1.0,
+      "drift_detected": false
+    },
+    "cumulative_failed_courses": {
+      "ks_stat": 0.1393,
+      "p_value": 0.0,
+      "drift_detected": true
+    },
+    "cumulative_repeats": {
+      "ks_stat": 0.0627,
+      "p_value": 0.00552,
+      "drift_detected": true
+    },
+    "failed_courses_current_year": {
+      "ks_stat": 0.006,
+      "p_value": 1.0,
+      "drift_detected": false
+    },
+    "attendance_rate_current": {
+      "ks_stat": 0.0593,
+      "p_value": 0.01016,
+      "drift_detected": false
+    },
+    "attendance_mean_2y": {
+      "ks_stat": 0.0567,
+      "p_value": 0.01617,
+      "drift_detected": false
+    },
+    "attendance_slope": {
+      "ks_stat": 0.0713,
+      "p_value": 0.00096,
+      "drift_detected": true
+    },
+    "attendance_volatility": {
+      "ks_stat": 0.0547,
+      "p_value": 0.02259,
+      "drift_detected": false
+    },
+    "attendance_consecutive_drops": {
+      "ks_stat": 0.034,
+      "p_value": 0.3513,
+      "drift_detected": false
+    },
+    "is_chronically_absent": {
+      "ks_stat": 0.038,
+      "p_value": 0.22897,
+      "drift_detected": false
+    },
+    "cumulative_absent_days": {
+      "ks_stat": 0.1773,
+      "p_value": 0.0,
+      "drift_detected": true
+    },
+    "total_suspensions": {
+      "ks_stat": 0.006,
+      "p_value": 1.0,
+      "drift_detected": false
+    },
+    "total_infractions": {
+      "ks_stat": 0.1213,
+      "p_value": 0.0,
+      "drift_detected": true
+    },
+    "total_mobility": {
+      "ks_stat": 0.1547,
+      "p_value": 0.0,
+      "drift_detected": true
+    },
+    "ses_index": {
+      "ks_stat": 0.0,
+      "p_value": 1.0,
+      "drift_detected": false
+    },
+    "gender_code": {
+      "ks_stat": 0.0,
+      "p_value": 1.0,
+      "drift_detected": false
+    },
+    "special_education": {
+      "ks_stat": 0.0,
+      "p_value": 1.0,
+      "drift_detected": false
+    },
+    "school_resource_index": {
+      "ks_stat": 0.006,
+      "p_value": 1.0,
+      "drift_detected": false
+    },
+    "student_teacher_ratio": {
+      "ks_stat": 0.0053,
+      "p_value": 1.0,
+      "drift_detected": false
+    }
+  },
+  "status": "HEALTHY",
+  "alerts": [
+    "Feature drift detected for 'gpa_slope' (p-value=0.00007)",
+    "Feature drift detected for 'gpa_volatility' (p-value=0.00111)",
+    "Feature drift detected for 'cumulative_failed_courses' (p-value=0.00000)",
+    "Feature drift detected for 'cumulative_repeats' (p-value=0.00552)",
+    "Feature drift detected for 'attendance_slope' (p-value=0.00096)",
+    "Feature drift detected for 'cumulative_absent_days' (p-value=0.00000)",
+    "Feature drift detected for 'total_infractions' (p-value=0.00000)",
+    "Feature drift detected for 'total_mobility' (p-value=0.00000)"
+  ]
+}

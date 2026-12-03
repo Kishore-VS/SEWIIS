@@ -1,0 +1,938 @@
+[
+  {
+    "model_name": "LogisticRegression",
+    "roc_auc": 0.8831,
+    "pr_auc": 0.7461,
+    "f1_score": 0.73,
+    "precision": 0.7036,
+    "recall": 0.7585,
+    "precision_at_5": 0.8533,
+    "recall_at_5": 0.1561,
+    "lift_at_5": 3.122,
+    "precision_at_10": 0.88,
+    "recall_at_10": 0.322,
+    "lift_at_10": 3.2195,
+    "precision_at_20": 0.81,
+    "recall_at_20": 0.5927,
+    "lift_at_20": 2.9634,
+    "brier_score": 0.1153,
+    "expected_calibration_error": 0.0664,
+    "capacity_curve": [
+      {
+        "capacity_percent": 1,
+        "students_reached": 15,
+        "dropouts_caught": 13,
+        "precision": 0.8667,
+        "recall": 0.0317
+      },
+      {
+        "capacity_percent": 3,
+        "students_reached": 45,
+        "dropouts_caught": 38,
+        "precision": 0.8444,
+        "recall": 0.0927
+      },
+      {
+        "capacity_percent": 5,
+        "students_reached": 75,
+        "dropouts_caught": 64,
+        "precision": 0.8533,
+        "recall": 0.1561
+      },
+      {
+        "capacity_percent": 7,
+        "students_reached": 105,
+        "dropouts_caught": 91,
+        "precision": 0.8667,
+        "recall": 0.222
+      },
+      {
+        "capacity_percent": 9,
+        "students_reached": 135,
+        "dropouts_caught": 117,
+        "precision": 0.8667,
+        "recall": 0.2854
+      },
+      {
+        "capacity_percent": 11,
+        "students_reached": 165,
+        "dropouts_caught": 147,
+        "precision": 0.8909,
+        "recall": 0.3585
+      },
+      {
+        "capacity_percent": 13,
+        "students_reached": 195,
+        "dropouts_caught": 171,
+        "precision": 0.8769,
+        "recall": 0.4171
+      },
+      {
+        "capacity_percent": 15,
+        "students_reached": 225,
+        "dropouts_caught": 199,
+        "precision": 0.8844,
+        "recall": 0.4854
+      },
+      {
+        "capacity_percent": 17,
+        "students_reached": 255,
+        "dropouts_caught": 221,
+        "precision": 0.8667,
+        "recall": 0.539
+      },
+      {
+        "capacity_percent": 19,
+        "students_reached": 285,
+        "dropouts_caught": 235,
+        "precision": 0.8246,
+        "recall": 0.5732
+      },
+      {
+        "capacity_percent": 21,
+        "students_reached": 315,
+        "dropouts_caught": 252,
+        "precision": 0.8,
+        "recall": 0.6146
+      },
+      {
+        "capacity_percent": 23,
+        "students_reached": 345,
+        "dropouts_caught": 272,
+        "precision": 0.7884,
+        "recall": 0.6634
+      },
+      {
+        "capacity_percent": 25,
+        "students_reached": 375,
+        "dropouts_caught": 281,
+        "precision": 0.7493,
+        "recall": 0.6854
+      },
+      {
+        "capacity_percent": 27,
+        "students_reached": 405,
+        "dropouts_caught": 294,
+        "precision": 0.7259,
+        "recall": 0.7171
+      },
+      {
+        "capacity_percent": 29,
+        "students_reached": 435,
+        "dropouts_caught": 306,
+        "precision": 0.7034,
+        "recall": 0.7463
+      },
+      {
+        "capacity_percent": 31,
+        "students_reached": 465,
+        "dropouts_caught": 316,
+        "precision": 0.6796,
+        "recall": 0.7707
+      },
+      {
+        "capacity_percent": 33,
+        "students_reached": 495,
+        "dropouts_caught": 323,
+        "precision": 0.6525,
+        "recall": 0.7878
+      },
+      {
+        "capacity_percent": 35,
+        "students_reached": 525,
+        "dropouts_caught": 332,
+        "precision": 0.6324,
+        "recall": 0.8098
+      },
+      {
+        "capacity_percent": 37,
+        "students_reached": 555,
+        "dropouts_caught": 342,
+        "precision": 0.6162,
+        "recall": 0.8341
+      },
+      {
+        "capacity_percent": 39,
+        "students_reached": 585,
+        "dropouts_caught": 350,
+        "precision": 0.5983,
+        "recall": 0.8537
+      },
+      {
+        "capacity_percent": 41,
+        "students_reached": 615,
+        "dropouts_caught": 355,
+        "precision": 0.5772,
+        "recall": 0.8659
+      },
+      {
+        "capacity_percent": 43,
+        "students_reached": 645,
+        "dropouts_caught": 358,
+        "precision": 0.555,
+        "recall": 0.8732
+      },
+      {
+        "capacity_percent": 45,
+        "students_reached": 675,
+        "dropouts_caught": 364,
+        "precision": 0.5393,
+        "recall": 0.8878
+      },
+      {
+        "capacity_percent": 47,
+        "students_reached": 705,
+        "dropouts_caught": 366,
+        "precision": 0.5191,
+        "recall": 0.8927
+      },
+      {
+        "capacity_percent": 49,
+        "students_reached": 735,
+        "dropouts_caught": 368,
+        "precision": 0.5007,
+        "recall": 0.8976
+      }
+    ],
+    "reliability_curve": [
+      {
+        "mean_predicted_prob": 0.0065,
+        "fraction_of_positives": 0.0556
+      },
+      {
+        "mean_predicted_prob": 0.1818,
+        "fraction_of_positives": 0.0606
+      },
+      {
+        "mean_predicted_prob": 0.2187,
+        "fraction_of_positives": 0.1515
+      },
+      {
+        "mean_predicted_prob": 0.3885,
+        "fraction_of_positives": 0.3016
+      },
+      {
+        "mean_predicted_prob": 0.4642,
+        "fraction_of_positives": 0.1
+      },
+      {
+        "mean_predicted_prob": 0.6226,
+        "fraction_of_positives": 0.4464
+      },
+      {
+        "mean_predicted_prob": 0.7386,
+        "fraction_of_positives": 0.5962
+      },
+      {
+        "mean_predicted_prob": 0.8673,
+        "fraction_of_positives": 1.0
+      },
+      {
+        "mean_predicted_prob": 0.9989,
+        "fraction_of_positives": 0.8813
+      }
+    ]
+  },
+  {
+    "model_name": "RandomForest",
+    "roc_auc": 0.8449,
+    "pr_auc": 0.6844,
+    "f1_score": 0.7207,
+    "precision": 0.6946,
+    "recall": 0.7488,
+    "precision_at_5": 0.8667,
+    "recall_at_5": 0.1585,
+    "lift_at_5": 3.1707,
+    "precision_at_10": 0.8467,
+    "recall_at_10": 0.3098,
+    "lift_at_10": 3.0976,
+    "precision_at_20": 0.8067,
+    "recall_at_20": 0.5902,
+    "lift_at_20": 2.9512,
+    "brier_score": 0.131,
+    "expected_calibration_error": 0.0855,
+    "capacity_curve": [
+      {
+        "capacity_percent": 1,
+        "students_reached": 15,
+        "dropouts_caught": 14,
+        "precision": 0.9333,
+        "recall": 0.0341
+      },
+      {
+        "capacity_percent": 3,
+        "students_reached": 45,
+        "dropouts_caught": 38,
+        "precision": 0.8444,
+        "recall": 0.0927
+      },
+      {
+        "capacity_percent": 5,
+        "students_reached": 75,
+        "dropouts_caught": 65,
+        "precision": 0.8667,
+        "recall": 0.1585
+      },
+      {
+        "capacity_percent": 7,
+        "students_reached": 105,
+        "dropouts_caught": 91,
+        "precision": 0.8667,
+        "recall": 0.222
+      },
+      {
+        "capacity_percent": 9,
+        "students_reached": 135,
+        "dropouts_caught": 116,
+        "precision": 0.8593,
+        "recall": 0.2829
+      },
+      {
+        "capacity_percent": 11,
+        "students_reached": 165,
+        "dropouts_caught": 137,
+        "precision": 0.8303,
+        "recall": 0.3341
+      },
+      {
+        "capacity_percent": 13,
+        "students_reached": 195,
+        "dropouts_caught": 160,
+        "precision": 0.8205,
+        "recall": 0.3902
+      },
+      {
+        "capacity_percent": 15,
+        "students_reached": 225,
+        "dropouts_caught": 186,
+        "precision": 0.8267,
+        "recall": 0.4537
+      },
+      {
+        "capacity_percent": 17,
+        "students_reached": 255,
+        "dropouts_caught": 210,
+        "precision": 0.8235,
+        "recall": 0.5122
+      },
+      {
+        "capacity_percent": 19,
+        "students_reached": 285,
+        "dropouts_caught": 232,
+        "precision": 0.814,
+        "recall": 0.5659
+      },
+      {
+        "capacity_percent": 21,
+        "students_reached": 315,
+        "dropouts_caught": 248,
+        "precision": 0.7873,
+        "recall": 0.6049
+      },
+      {
+        "capacity_percent": 23,
+        "students_reached": 345,
+        "dropouts_caught": 264,
+        "precision": 0.7652,
+        "recall": 0.6439
+      },
+      {
+        "capacity_percent": 25,
+        "students_reached": 375,
+        "dropouts_caught": 283,
+        "precision": 0.7547,
+        "recall": 0.6902
+      },
+      {
+        "capacity_percent": 27,
+        "students_reached": 405,
+        "dropouts_caught": 296,
+        "precision": 0.7309,
+        "recall": 0.722
+      },
+      {
+        "capacity_percent": 29,
+        "students_reached": 435,
+        "dropouts_caught": 305,
+        "precision": 0.7011,
+        "recall": 0.7439
+      },
+      {
+        "capacity_percent": 31,
+        "students_reached": 465,
+        "dropouts_caught": 312,
+        "precision": 0.671,
+        "recall": 0.761
+      },
+      {
+        "capacity_percent": 33,
+        "students_reached": 495,
+        "dropouts_caught": 321,
+        "precision": 0.6485,
+        "recall": 0.7829
+      },
+      {
+        "capacity_percent": 35,
+        "students_reached": 525,
+        "dropouts_caught": 326,
+        "precision": 0.621,
+        "recall": 0.7951
+      },
+      {
+        "capacity_percent": 37,
+        "students_reached": 555,
+        "dropouts_caught": 331,
+        "precision": 0.5964,
+        "recall": 0.8073
+      },
+      {
+        "capacity_percent": 39,
+        "students_reached": 585,
+        "dropouts_caught": 334,
+        "precision": 0.5709,
+        "recall": 0.8146
+      },
+      {
+        "capacity_percent": 41,
+        "students_reached": 615,
+        "dropouts_caught": 336,
+        "precision": 0.5463,
+        "recall": 0.8195
+      },
+      {
+        "capacity_percent": 43,
+        "students_reached": 645,
+        "dropouts_caught": 340,
+        "precision": 0.5271,
+        "recall": 0.8293
+      },
+      {
+        "capacity_percent": 45,
+        "students_reached": 675,
+        "dropouts_caught": 341,
+        "precision": 0.5052,
+        "recall": 0.8317
+      },
+      {
+        "capacity_percent": 47,
+        "students_reached": 705,
+        "dropouts_caught": 346,
+        "precision": 0.4908,
+        "recall": 0.8439
+      },
+      {
+        "capacity_percent": 49,
+        "students_reached": 735,
+        "dropouts_caught": 347,
+        "precision": 0.4721,
+        "recall": 0.8463
+      }
+    ],
+    "reliability_curve": [
+      {
+        "mean_predicted_prob": 0.0004,
+        "fraction_of_positives": 0.0867
+      },
+      {
+        "mean_predicted_prob": 0.1187,
+        "fraction_of_positives": 0.25
+      },
+      {
+        "mean_predicted_prob": 0.2548,
+        "fraction_of_positives": 0.3333
+      },
+      {
+        "mean_predicted_prob": 0.3309,
+        "fraction_of_positives": 0.0
+      },
+      {
+        "mean_predicted_prob": 0.4327,
+        "fraction_of_positives": 0.2745
+      },
+      {
+        "mean_predicted_prob": 0.5876,
+        "fraction_of_positives": 0.2333
+      },
+      {
+        "mean_predicted_prob": 0.687,
+        "fraction_of_positives": 0.549
+      },
+      {
+        "mean_predicted_prob": 0.7483,
+        "fraction_of_positives": 0.5429
+      },
+      {
+        "mean_predicted_prob": 1.0,
+        "fraction_of_positives": 0.8182
+      }
+    ]
+  },
+  {
+    "model_name": "ExtraTrees",
+    "roc_auc": 0.8811,
+    "pr_auc": 0.7486,
+    "f1_score": 0.7291,
+    "precision": 0.7696,
+    "recall": 0.6927,
+    "precision_at_5": 0.8667,
+    "recall_at_5": 0.1585,
+    "lift_at_5": 3.1707,
+    "precision_at_10": 0.88,
+    "recall_at_10": 0.322,
+    "lift_at_10": 3.2195,
+    "precision_at_20": 0.8233,
+    "recall_at_20": 0.6024,
+    "lift_at_20": 3.0122,
+    "brier_score": 0.1172,
+    "expected_calibration_error": 0.0743,
+    "capacity_curve": [
+      {
+        "capacity_percent": 1,
+        "students_reached": 15,
+        "dropouts_caught": 14,
+        "precision": 0.9333,
+        "recall": 0.0341
+      },
+      {
+        "capacity_percent": 3,
+        "students_reached": 45,
+        "dropouts_caught": 41,
+        "precision": 0.9111,
+        "recall": 0.1
+      },
+      {
+        "capacity_percent": 5,
+        "students_reached": 75,
+        "dropouts_caught": 65,
+        "precision": 0.8667,
+        "recall": 0.1585
+      },
+      {
+        "capacity_percent": 7,
+        "students_reached": 105,
+        "dropouts_caught": 90,
+        "precision": 0.8571,
+        "recall": 0.2195
+      },
+      {
+        "capacity_percent": 9,
+        "students_reached": 135,
+        "dropouts_caught": 119,
+        "precision": 0.8815,
+        "recall": 0.2902
+      },
+      {
+        "capacity_percent": 11,
+        "students_reached": 165,
+        "dropouts_caught": 144,
+        "precision": 0.8727,
+        "recall": 0.3512
+      },
+      {
+        "capacity_percent": 13,
+        "students_reached": 195,
+        "dropouts_caught": 173,
+        "precision": 0.8872,
+        "recall": 0.422
+      },
+      {
+        "capacity_percent": 15,
+        "students_reached": 225,
+        "dropouts_caught": 199,
+        "precision": 0.8844,
+        "recall": 0.4854
+      },
+      {
+        "capacity_percent": 17,
+        "students_reached": 255,
+        "dropouts_caught": 218,
+        "precision": 0.8549,
+        "recall": 0.5317
+      },
+      {
+        "capacity_percent": 19,
+        "students_reached": 285,
+        "dropouts_caught": 237,
+        "precision": 0.8316,
+        "recall": 0.578
+      },
+      {
+        "capacity_percent": 21,
+        "students_reached": 315,
+        "dropouts_caught": 256,
+        "precision": 0.8127,
+        "recall": 0.6244
+      },
+      {
+        "capacity_percent": 23,
+        "students_reached": 345,
+        "dropouts_caught": 274,
+        "precision": 0.7942,
+        "recall": 0.6683
+      },
+      {
+        "capacity_percent": 25,
+        "students_reached": 375,
+        "dropouts_caught": 286,
+        "precision": 0.7627,
+        "recall": 0.6976
+      },
+      {
+        "capacity_percent": 27,
+        "students_reached": 405,
+        "dropouts_caught": 293,
+        "precision": 0.7235,
+        "recall": 0.7146
+      },
+      {
+        "capacity_percent": 29,
+        "students_reached": 435,
+        "dropouts_caught": 302,
+        "precision": 0.6943,
+        "recall": 0.7366
+      },
+      {
+        "capacity_percent": 31,
+        "students_reached": 465,
+        "dropouts_caught": 312,
+        "precision": 0.671,
+        "recall": 0.761
+      },
+      {
+        "capacity_percent": 33,
+        "students_reached": 495,
+        "dropouts_caught": 324,
+        "precision": 0.6545,
+        "recall": 0.7902
+      },
+      {
+        "capacity_percent": 35,
+        "students_reached": 525,
+        "dropouts_caught": 331,
+        "precision": 0.6305,
+        "recall": 0.8073
+      },
+      {
+        "capacity_percent": 37,
+        "students_reached": 555,
+        "dropouts_caught": 338,
+        "precision": 0.609,
+        "recall": 0.8244
+      },
+      {
+        "capacity_percent": 39,
+        "students_reached": 585,
+        "dropouts_caught": 342,
+        "precision": 0.5846,
+        "recall": 0.8341
+      },
+      {
+        "capacity_percent": 41,
+        "students_reached": 615,
+        "dropouts_caught": 346,
+        "precision": 0.5626,
+        "recall": 0.8439
+      },
+      {
+        "capacity_percent": 43,
+        "students_reached": 645,
+        "dropouts_caught": 353,
+        "precision": 0.5473,
+        "recall": 0.861
+      },
+      {
+        "capacity_percent": 45,
+        "students_reached": 675,
+        "dropouts_caught": 359,
+        "precision": 0.5319,
+        "recall": 0.8756
+      },
+      {
+        "capacity_percent": 47,
+        "students_reached": 705,
+        "dropouts_caught": 364,
+        "precision": 0.5163,
+        "recall": 0.8878
+      },
+      {
+        "capacity_percent": 49,
+        "students_reached": 735,
+        "dropouts_caught": 368,
+        "precision": 0.5007,
+        "recall": 0.8976
+      }
+    ],
+    "reliability_curve": [
+      {
+        "mean_predicted_prob": 0.0075,
+        "fraction_of_positives": 0.0672
+      },
+      {
+        "mean_predicted_prob": 0.1591,
+        "fraction_of_positives": 0.2222
+      },
+      {
+        "mean_predicted_prob": 0.2221,
+        "fraction_of_positives": 0.0952
+      },
+      {
+        "mean_predicted_prob": 0.3446,
+        "fraction_of_positives": 0.2778
+      },
+      {
+        "mean_predicted_prob": 0.4605,
+        "fraction_of_positives": 0.3067
+      },
+      {
+        "mean_predicted_prob": 0.669,
+        "fraction_of_positives": 0.3846
+      },
+      {
+        "mean_predicted_prob": 0.7772,
+        "fraction_of_positives": 0.6311
+      },
+      {
+        "mean_predicted_prob": 0.8462,
+        "fraction_of_positives": 0.7
+      },
+      {
+        "mean_predicted_prob": 0.9988,
+        "fraction_of_positives": 0.8675
+      }
+    ]
+  },
+  {
+    "model_name": "GradientBoosting",
+    "roc_auc": 0.8491,
+    "pr_auc": 0.672,
+    "f1_score": 0.7303,
+    "precision": 0.7062,
+    "recall": 0.7561,
+    "precision_at_5": 0.7333,
+    "recall_at_5": 0.1341,
+    "lift_at_5": 2.6829,
+    "precision_at_10": 0.7733,
+    "recall_at_10": 0.2829,
+    "lift_at_10": 2.8293,
+    "precision_at_20": 0.77,
+    "recall_at_20": 0.5634,
+    "lift_at_20": 2.8171,
+    "brier_score": 0.1333,
+    "expected_calibration_error": 0.0712,
+    "capacity_curve": [
+      {
+        "capacity_percent": 1,
+        "students_reached": 15,
+        "dropouts_caught": 9,
+        "precision": 0.6,
+        "recall": 0.022
+      },
+      {
+        "capacity_percent": 3,
+        "students_reached": 45,
+        "dropouts_caught": 30,
+        "precision": 0.6667,
+        "recall": 0.0732
+      },
+      {
+        "capacity_percent": 5,
+        "students_reached": 75,
+        "dropouts_caught": 55,
+        "precision": 0.7333,
+        "recall": 0.1341
+      },
+      {
+        "capacity_percent": 7,
+        "students_reached": 105,
+        "dropouts_caught": 81,
+        "precision": 0.7714,
+        "recall": 0.1976
+      },
+      {
+        "capacity_percent": 9,
+        "students_reached": 135,
+        "dropouts_caught": 104,
+        "precision": 0.7704,
+        "recall": 0.2537
+      },
+      {
+        "capacity_percent": 11,
+        "students_reached": 165,
+        "dropouts_caught": 130,
+        "precision": 0.7879,
+        "recall": 0.3171
+      },
+      {
+        "capacity_percent": 13,
+        "students_reached": 195,
+        "dropouts_caught": 154,
+        "precision": 0.7897,
+        "recall": 0.3756
+      },
+      {
+        "capacity_percent": 15,
+        "students_reached": 225,
+        "dropouts_caught": 175,
+        "precision": 0.7778,
+        "recall": 0.4268
+      },
+      {
+        "capacity_percent": 17,
+        "students_reached": 255,
+        "dropouts_caught": 197,
+        "precision": 0.7725,
+        "recall": 0.4805
+      },
+      {
+        "capacity_percent": 19,
+        "students_reached": 285,
+        "dropouts_caught": 221,
+        "precision": 0.7754,
+        "recall": 0.539
+      },
+      {
+        "capacity_percent": 21,
+        "students_reached": 315,
+        "dropouts_caught": 244,
+        "precision": 0.7746,
+        "recall": 0.5951
+      },
+      {
+        "capacity_percent": 23,
+        "students_reached": 345,
+        "dropouts_caught": 266,
+        "precision": 0.771,
+        "recall": 0.6488
+      },
+      {
+        "capacity_percent": 25,
+        "students_reached": 375,
+        "dropouts_caught": 284,
+        "precision": 0.7573,
+        "recall": 0.6927
+      },
+      {
+        "capacity_percent": 27,
+        "students_reached": 405,
+        "dropouts_caught": 293,
+        "precision": 0.7235,
+        "recall": 0.7146
+      },
+      {
+        "capacity_percent": 29,
+        "students_reached": 435,
+        "dropouts_caught": 308,
+        "precision": 0.708,
+        "recall": 0.7512
+      },
+      {
+        "capacity_percent": 31,
+        "students_reached": 465,
+        "dropouts_caught": 316,
+        "precision": 0.6796,
+        "recall": 0.7707
+      },
+      {
+        "capacity_percent": 33,
+        "students_reached": 495,
+        "dropouts_caught": 321,
+        "precision": 0.6485,
+        "recall": 0.7829
+      },
+      {
+        "capacity_percent": 35,
+        "students_reached": 525,
+        "dropouts_caught": 329,
+        "precision": 0.6267,
+        "recall": 0.8024
+      },
+      {
+        "capacity_percent": 37,
+        "students_reached": 555,
+        "dropouts_caught": 335,
+        "precision": 0.6036,
+        "recall": 0.8171
+      },
+      {
+        "capacity_percent": 39,
+        "students_reached": 585,
+        "dropouts_caught": 338,
+        "precision": 0.5778,
+        "recall": 0.8244
+      },
+      {
+        "capacity_percent": 41,
+        "students_reached": 615,
+        "dropouts_caught": 340,
+        "precision": 0.5528,
+        "recall": 0.8293
+      },
+      {
+        "capacity_percent": 43,
+        "students_reached": 645,
+        "dropouts_caught": 343,
+        "precision": 0.5318,
+        "recall": 0.8366
+      },
+      {
+        "capacity_percent": 45,
+        "students_reached": 675,
+        "dropouts_caught": 347,
+        "precision": 0.5141,
+        "recall": 0.8463
+      },
+      {
+        "capacity_percent": 47,
+        "students_reached": 705,
+        "dropouts_caught": 348,
+        "precision": 0.4936,
+        "recall": 0.8488
+      },
+      {
+        "capacity_percent": 49,
+        "students_reached": 735,
+        "dropouts_caught": 350,
+        "precision": 0.4762,
+        "recall": 0.8537
+      }
+    ],
+    "reliability_curve": [
+      {
+        "mean_predicted_prob": 0.0,
+        "fraction_of_positives": 0.0779
+      },
+      {
+        "mean_predicted_prob": 0.2,
+        "fraction_of_positives": 0.1071
+      },
+      {
+        "mean_predicted_prob": 0.2474,
+        "fraction_of_positives": 0.202
+      },
+      {
+        "mean_predicted_prob": 0.4351,
+        "fraction_of_positives": 0.2727
+      },
+      {
+        "mean_predicted_prob": 0.59,
+        "fraction_of_positives": 1.0
+      },
+      {
+        "mean_predicted_prob": 0.6678,
+        "fraction_of_positives": 0.4632
+      },
+      {
+        "mean_predicted_prob": 0.7591,
+        "fraction_of_positives": 0.6667
+      },
+      {
+        "mean_predicted_prob": 0.8367,
+        "fraction_of_positives": 0.8
+      },
+      {
+        "mean_predicted_prob": 0.9979,
+        "fraction_of_positives": 0.7731
+      }
+    ]
+  }
+]

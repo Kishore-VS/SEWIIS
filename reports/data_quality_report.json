@@ -1,0 +1,43 @@
+{
+  "dataset_name": "District Longitudinal Cohort",
+  "total_rows": 15000,
+  "total_columns": 20,
+  "passed": true,
+  "issues": [],
+  "warnings": [],
+  "metrics": {
+    "duplicate_temporal_keys": 0,
+    "missing_percentages": {
+      "student_id": 0.0,
+      "school_id": 0.0,
+      "school_year": 0.0,
+      "term": 0.0,
+      "grade_level": 0.0,
+      "grade_numeric": 0.0,
+      "attendance_rate": 0.0,
+      "absent_days": 0.0,
+      "failed_courses": 0.0,
+      "cumulative_repeats": 0.0,
+      "is_repeated": 0.0,
+      "infractions_count": 0.0,
+      "suspensions_count": 0.0,
+      "mobility_count": 0.0,
+      "gender": 0.0,
+      "ethnicity": 0.0,
+      "socioeconomic_status": 0.0,
+      "first_language": 0.0,
+      "special_education": 0.0,
+      "is_dropout": 0.0
+    },
+    "target_distribution": {
+      "0": 0.8311,
+      "1": 0.1689
+    },
+    "unique_students": 1500,
+    "unique_schools": 8,
+    "year_range": [
+      2018,
+      2022
+    ]
+  }
+}

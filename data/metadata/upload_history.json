@@ -1,0 +1,48 @@
+[
+  {
+    "filename": "20260926_051048_clean_students_complete.csv",
+    "original_name": "clean_students_complete.csv",
+    "uploaded_at": "2026-09-26T05:10:48.751056+00:00",
+    "rows": 39170,
+    "columns": 8,
+    "size_bytes": 2313506,
+    "column_names": [
+      "Unnamed: 0",
+      "Student ID",
+      "student_name",
+      "gender",
+      "grade",
+      "school_name",
+      "reading_score",
+      "math_score"
+    ],
+    "status": "uploaded"
+  },
+  {
+    "filename": "20260926_051030_student-dataset.csv",
+    "original_name": "student-dataset.csv",
+    "uploaded_at": "2026-09-26T05:10:30.955521+00:00",
+    "rows": 307,
+    "columns": 16,
+    "size_bytes": 27433,
+    "column_names": [
+      "id",
+      "name",
+      "nationality",
+      "city",
+      "latitude",
+      "longitude",
+      "gender",
+      "ethnic.group",
+      "age",
+      "english.grade",
+      "math.grade",
+      "sciences.grade",
+      "language.grade",
+      "portfolio.rating",
+      "coverletter.rating",
+      "refletter.rating"
+    ],
+    "status": "uploaded"
+  }
+]

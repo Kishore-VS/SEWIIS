@@ -1,0 +1,127 @@
+{
+  "overall_metrics": {
+    "total_samples": 1500,
+    "overall_tpr": 0.6927,
+    "overall_ppv": 0.7696,
+    "overall_selection_rate": 0.246
+  },
+  "subgroup_audits": {
+    "gender": {
+      "FEMALE": {
+        "count": 774,
+        "tpr_recall": 0.6967,
+        "fpr": 0.0746,
+        "ppv_precision": 0.7778,
+        "selection_rate": 0.2442
+      },
+      "MALE": {
+        "count": 726,
+        "tpr_recall": 0.6884,
+        "fpr": 0.0816,
+        "ppv_precision": 0.7611,
+        "selection_rate": 0.2479
+      }
+    },
+    "ethnicity": {
+      "GROUP_A": {
+        "count": 444,
+        "tpr_recall": 0.6667,
+        "fpr": 0.0737,
+        "ppv_precision": 0.7928,
+        "selection_rate": 0.25
+      },
+      "GROUP_B": {
+        "count": 531,
+        "tpr_recall": 0.7226,
+        "fpr": 0.0863,
+        "ppv_precision": 0.7444,
+        "selection_rate": 0.2505
+      },
+      "GROUP_C": {
+        "count": 294,
+        "tpr_recall": 0.6709,
+        "fpr": 0.0791,
+        "ppv_precision": 0.7571,
+        "selection_rate": 0.2381
+      },
+      "GROUP_D": {
+        "count": 231,
+        "tpr_recall": 0.7097,
+        "fpr": 0.0651,
+        "ppv_precision": 0.8,
+        "selection_rate": 0.2381
+      }
+    },
+    "socioeconomic_status": {
+      "HIGH": {
+        "count": 292,
+        "tpr_recall": 0.087,
+        "fpr": 0.0,
+        "ppv_precision": 1.0,
+        "selection_rate": 0.0068
+      },
+      "LOW": {
+        "count": 527,
+        "tpr_recall": 0.8603,
+        "fpr": 0.2588,
+        "ppv_precision": 0.78,
+        "selection_rate": 0.5693
+      },
+      "MIDDLE": {
+        "count": 681,
+        "tpr_recall": 0.4174,
+        "fpr": 0.0336,
+        "ppv_precision": 0.7164,
+        "selection_rate": 0.0984
+      }
+    }
+  },
+  "disparity_ratios": {
+    "gender": {
+      "FEMALE": {
+        "tpr_disparity_vs_ref": 1.0,
+        "reference_group": "FEMALE"
+      },
+      "MALE": {
+        "tpr_disparity_vs_ref": 0.988,
+        "reference_group": "FEMALE"
+      }
+    },
+    "ethnicity": {
+      "GROUP_A": {
+        "tpr_disparity_vs_ref": 0.923,
+        "reference_group": "GROUP_B"
+      },
+      "GROUP_B": {
+        "tpr_disparity_vs_ref": 1.0,
+        "reference_group": "GROUP_B"
+      },
+      "GROUP_C": {
+        "tpr_disparity_vs_ref": 0.928,
+        "reference_group": "GROUP_B"
+      },
+      "GROUP_D": {
+        "tpr_disparity_vs_ref": 0.982,
+        "reference_group": "GROUP_B"
+      }
+    },
+    "socioeconomic_status": {
+      "HIGH": {
+        "tpr_disparity_vs_ref": 0.208,
+        "reference_group": "MIDDLE"
+      },
+      "LOW": {
+        "tpr_disparity_vs_ref": 2.061,
+        "reference_group": "MIDDLE"
+      },
+      "MIDDLE": {
+        "tpr_disparity_vs_ref": 1.0,
+        "reference_group": "MIDDLE"
+      }
+    }
+  },
+  "fairness_summary": [
+    "Disparity Alert: Group 'HIGH' for attribute 'socioeconomic_status' has TPR ratio 0.208 relative to reference group 'MIDDLE'.",
+    "Disparity Alert: Group 'LOW' for attribute 'socioeconomic_status' has TPR ratio 2.061 relative to reference group 'MIDDLE'."
+  ]
+}

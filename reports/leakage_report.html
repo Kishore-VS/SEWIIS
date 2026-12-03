@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>Prediction-Time Leakage Audit</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 40px; background: #f8fafc; color: #1e293b; }
+        .card { background: white; padding: 24px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 24px; }
+        .badge { display: inline-block; padding: 6px 12px; border-radius: 9999px; font-weight: 600; color: white; background: #10b981; }
+        table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+        th, td { padding: 8px; border: 1px solid #e2e8f0; text-align: left; }
+        th { background: #f1f5f9; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Prediction-Time Leakage Audit Report</h1>
+        <p><strong>Status:</strong> <span class="badge">CLEAN (NO LEAKAGE)</span></p>
+        <p><strong>Total Features Audited:</strong> 24 | <strong>Cutoff Year:</strong> 2022</p>
+    </div>
+    <div class="card">
+        <h2>Leakage Audit Findings</h2>
+        <table>
+            <thead><tr><th>Feature</th><th>Severity</th><th>Audit Reason</th></tr></thead>
+            <tbody><tr><td colspan='3' style='text-align:center;color:#10b981'>All features passed leakage audit.</td></tr></tbody>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>Model Health & Drift Monitoring</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 40px; background: #f8fafc; color: #1e293b; }
+        .card { background: white; padding: 24px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 24px; }
+        .badge { display: inline-block; padding: 6px 12px; border-radius: 9999px; font-weight: 600; color: white; background: #10b981; }
+        table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+        th, td { padding: 8px; border: 1px solid #e2e8f0; text-align: left; }
+        th { background: #f1f5f9; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Model Health & Distribution Drift Monitoring</h1>
+        <p>Operational Status: <span class="badge">HEALTHY</span></p>
+        <p><strong>Prediction Score PSI:</strong> N/A (N/A)</p>
+    </div>
+    <div class="card">
+        <h2>Monitoring Alerts</h2>
+        <ul><li>Feature drift detected for 'gpa_slope' (p-value=0.00007)</li><li>Feature drift detected for 'gpa_volatility' (p-value=0.00111)</li><li>Feature drift detected for 'cumulative_failed_courses' (p-value=0.00000)</li><li>Feature drift detected for 'cumulative_repeats' (p-value=0.00552)</li><li>Feature drift detected for 'attendance_slope' (p-value=0.00096)</li><li>Feature drift detected for 'cumulative_absent_days' (p-value=0.00000)</li><li>Feature drift detected for 'total_infractions' (p-value=0.00000)</li><li>Feature drift detected for 'total_mobility' (p-value=0.00000)</li></ul>
+    </div>
+    <div class="card">
+        <h2>Feature Distribution Drift Audit (Kolmogorov-Smirnov)</h2>
+        <table>
+            <thead><tr><th>Feature</th><th>KS Statistic</th><th>p-value</th><th>Drift Status</th></tr></thead>
+            <tbody><tr><td>gpa_current</td><td>0.036</td><td>0.28549</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>gpa_mean_2y</td><td>0.0293</td><td>0.53889</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>gpa_mean_3y</td><td>0.0233</td><td>0.809</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>gpa_slope</td><td>0.0827</td><td>7e-05</td><td style='color:#dc2626;font-weight:bold'>DRIFT</td></tr><tr><td>gpa_volatility</td><td>0.0707</td><td>0.00111</td><td style='color:#dc2626;font-weight:bold'>DRIFT</td></tr><tr><td>gpa_consecutive_drops</td><td>0.004</td><td>1.0</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>cumulative_failed_courses</td><td>0.1393</td><td>0.0</td><td style='color:#dc2626;font-weight:bold'>DRIFT</td></tr><tr><td>cumulative_repeats</td><td>0.0627</td><td>0.00552</td><td style='color:#dc2626;font-weight:bold'>DRIFT</td></tr><tr><td>failed_courses_current_year</td><td>0.006</td><td>1.0</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>attendance_rate_current</td><td>0.0593</td><td>0.01016</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>attendance_mean_2y</td><td>0.0567</td><td>0.01617</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>attendance_slope</td><td>0.0713</td><td>0.00096</td><td style='color:#dc2626;font-weight:bold'>DRIFT</td></tr><tr><td>attendance_volatility</td><td>0.0547</td><td>0.02259</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>attendance_consecutive_drops</td><td>0.034</td><td>0.3513</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>is_chronically_absent</td><td>0.038</td><td>0.22897</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>cumulative_absent_days</td><td>0.1773</td><td>0.0</td><td style='color:#dc2626;font-weight:bold'>DRIFT</td></tr><tr><td>total_suspensions</td><td>0.006</td><td>1.0</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>total_infractions</td><td>0.1213</td><td>0.0</td><td style='color:#dc2626;font-weight:bold'>DRIFT</td></tr><tr><td>total_mobility</td><td>0.1547</td><td>0.0</td><td style='color:#dc2626;font-weight:bold'>DRIFT</td></tr><tr><td>ses_index</td><td>0.0</td><td>1.0</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>gender_code</td><td>0.0</td><td>1.0</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>special_education</td><td>0.0</td><td>1.0</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>school_resource_index</td><td>0.006</td><td>1.0</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr><tr><td>student_teacher_ratio</td><td>0.0053</td><td>1.0</td><td style='color:#10b981;font-weight:bold'>STABLE</td></tr></tbody>
+        </table>
+    </div>
+</body>
+</html>
